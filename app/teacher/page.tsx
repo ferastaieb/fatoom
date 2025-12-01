@@ -56,7 +56,7 @@ export default function TeacherDashboard() {
                 description_prompt: description,
                 generated_code: null,
                 status: 'processing',
-                coin_price: coinPrice
+                price: coinPrice
             })
 
         setIsSubmitting(false)

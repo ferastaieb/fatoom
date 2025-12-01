@@ -52,7 +52,7 @@ export default function TeacherGamesPage() {
                         <CardHeader>
                             <CardTitle className="text-lg font-bold">{game.title}</CardTitle>
                             <CardDescription>
-                                Price: {game.coin_price || 0} coins
+                                Price: {game.price || 0} coins
                             </CardDescription>
                         </CardHeader>
                         <CardContent>
